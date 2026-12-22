@@ -1,0 +1,134 @@
+
+* {
+    font-family: "JetBrainsMono Nerd Font", "monospace";
+    font-size: 13px;
+    font-weight: 500;
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: transparent;
+    color: #e5e5ed;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: rgba(15, 17, 26, 0.82);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 0px;
+    padding: 3px 8px;
+}
+
+.modules-left {
+    margin: 7px 0 0 9px;
+}
+
+.modules-center {
+    margin-top: 7px;
+}
+
+.modules-right {
+    margin: 7px 9px 0 0;
+}
+
+#workspaces {
+    padding: 0 4px;
+}
+
+#workspaces button {
+    color: #777d91;
+    padding: 3px 9px;
+    margin: 3px 2px;
+    border-radius: 0px;
+    background: transparent;
+    transition: all 150ms ease;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+    background: rgba(145, 155, 210, 0.25);
+    border: 1px solid rgba(180, 190, 255, 0.2);
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.10);
+    color: white;
+}
+
+#clock {
+    color: #e4e6f4;
+    padding: 0 12px;
+    font-weight: 700;
+}
+
+#window {
+    color: #aeb3c8;
+    padding: 0 12px;
+}
+
+#cpu,
+#memory,
+#temperature,
+#pulseaudio,
+#network,
+#battery,
+#tray,
+#backlight {
+    padding: 0 10px;
+    margin: 3px 2px;
+    color: #c5c9dc;
+    border-radius: 9px;
+}
+
+#cpu:hover,
+#memory:hover,
+#temperature:hover,
+#pulseaudio:hover,
+#network:hover,
+#battery:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+#pulseaudio {
+    color: #b7c8f5;
+}
+
+#network {
+    color: #a9c9dc;
+}
+
+#battery {
+    color: #b8d8c0;
+}
+
+#battery.warning {
+    color: #e8c77d;
+}
+
+#battery.critical {
+    color: #ef8585;
+}
+
+#clock,
+#workspaces,
+#window,
+#cpu,
+#memory,
+#temperature,
+#pulseaudio,
+#network,
+#battery,
+#tray {
+    transition: all 150ms ease;
+}
+
+tooltip {
+    background: rgba(15, 17, 26, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+    color: #e5e5ed;
+    padding: 8px;
+}

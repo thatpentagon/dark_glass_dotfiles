@@ -1,0 +1,30 @@
+{
+  "name": "dark-glass-theme",
+  "displayName": "Dark Glass",
+  "description": "A muted, glassy dark color theme derived from the Dark Glass Hyprland and Kitty configuration.",
+  "version": "1.0.0",
+  "publisher": "tenacemenace",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "dark",
+    "glass",
+    "hyprland",
+    "kitty",
+    "theme"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Dark Glass",
+        "uiTheme": "vs-dark",
+        "path": "./themes/dark-glass-color-theme.json"
+      }
+    ]
+  }
+}
